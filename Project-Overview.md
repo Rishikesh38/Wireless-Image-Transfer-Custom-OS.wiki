@@ -65,7 +65,7 @@ Will update as per usage.
 
 # Shared Material
 
-Leveraging insights and materials from the Real-Time Embedded Systems (RTES) course to enhance capabilities in image processing and camera interfacing : [REFERENCE/CREDITS](https://sites.google.com/colorado.edu/ecen5623-summer)
+Leveraging insights, materials and my own code base from the Real-Time Embedded Systems (RTES) course to enhance capabilities in image processing and camera interfacing : [REFERENCE/CREDITS](https://sites.google.com/colorado.edu/ecen5623-summer)
 
 # Source Code Organization
 
