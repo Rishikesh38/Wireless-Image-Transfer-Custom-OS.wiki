@@ -36,13 +36,14 @@ The project employs two Raspberry Pi 4 boards, both of which have been procured 
 
 # Open Source Projects Used
 
-V4L2 : https://www.kernel.org/doc/html/v4.9/media/kapi/v4l2-intro.html
+[V4L2](https://www.kernel.org/doc/html/v4.9/media/kapi/v4l2-intro.html)
+
 Will update as per usage. 
 
 # Previously Discussed Content
 
-1) Sockets : https://github.com/cu-ecen-aeld/assignments-3-and-later-Rishikesh38/blob/main/server/aesdsocket.c
-2) Buildroot : https://github.com/cu-ecen-aeld/buildroot-assignments-base
+1) Sockets : [HERE](https://github.com/cu-ecen-aeld/assignments-3-and-later-Rishikesh38/blob/main/server/aesdsocket.c)
+2) Buildroot : [HERE](https://github.com/cu-ecen-aeld/buildroot-assignments-base)
 3) Utilizing character driver concepts for device interaction, incorporating principles of timers and scripting for enhanced functionality and efficiency in system operations.
 
 # New Content
@@ -54,11 +55,11 @@ Will update as per usage.
 
 # Shared Material
 
-Leveraging insights and materials from the Real-Time Embedded Systems (RTES) course to enhance capabilities in image processing and camera interfacing : https://sites.google.com/colorado.edu/ecen5623-summer
+Leveraging insights and materials from the Real-Time Embedded Systems (RTES) course to enhance capabilities in image processing and camera interfacing : [REFERENCE/CREDITS](https://sites.google.com/colorado.edu/ecen5623-summer)
 
 # Source Code Organization
 
-Entire Code base will be available at https://github.com/cu-ecen-aeld/final-project-Rishikesh38
+Entire Code base will be available at [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
 
 # project by
 
