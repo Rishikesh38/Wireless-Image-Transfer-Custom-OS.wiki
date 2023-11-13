@@ -38,7 +38,7 @@ The project will leverage the Buildroot build system for its development.
 
 # Hardware Platform
 
-The project employs two Raspberry Pi 4 boards, both of which have been procured from the department. Additionally, the camera utilized in this project has also been acquired through the department's resources.
+The project employs two Raspberry Pi 4 boards, both of which have been procured from the department. Additionally, the camera utilized in this project has also been acquired through the department's resources. The Raspberry Pi 4 supports buildroot and socket programming. It has slots to interface I/O like camera. 
 
 [Raspberry pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
 
