@@ -67,4 +67,4 @@ Rishikesh Sundaragiri (risu9872@colorado.edu) - Embedded Software Engineer
 
 
 # Schedule Page
-Project Schedule is 
+Project Schedule is [HERE](https://github.com/users/Rishikesh38/projects/2)
