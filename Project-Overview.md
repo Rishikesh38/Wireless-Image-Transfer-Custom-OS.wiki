@@ -40,6 +40,10 @@ The project will leverage the Buildroot build system for its development.
 
 The project employs two Raspberry Pi 4 boards, both of which have been procured from the department. Additionally, the camera utilized in this project has also been acquired through the department's resources.
 
+[Raspberry pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/)
+
+[Camera](https://www.logitech.com/en-us/products/webcams/c270-hd-webcam.960-000694.html)
+
 # Open Source Projects Used
 
 [V4L2](https://www.kernel.org/doc/html/v4.9/media/kapi/v4l2-intro.html)
@@ -66,11 +70,6 @@ Leveraging insights and materials from the Real-Time Embedded Systems (RTES) cou
 # Source Code Organization
 
 Entire Code base will be available at [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
-
-# project by
-
-Rishikesh Sundaragiri (risu9872@colorado.edu) - Embedded Software Engineer
-
 
 # Schedule Page
 Project Schedule is [HERE](https://github.com/users/Rishikesh38/projects/2)
