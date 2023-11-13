@@ -20,6 +20,12 @@ The client, equipped with an SD card, receives and stores the transmitted frames
 
 7. Documentation and User Guide: Create comprehensive documentation and a user guide for the wireless image transfer system, providing clear instructions for setup, configuration, and troubleshooting.
 
+## Motivation 
+
+The inspiration behind the "Wireless Image Transfer System" project is to delve into the realm of embedded systems, networking, and image processing using Raspberry Pi devices. The project aims to facilitate hands-on learning and skill development by implementing custom device drivers for camera interfacing, socket programming for TCP/IP communication, and the integration of SD card storage.
+
+By working on this project, I will gain practical insights into the intricacies of Linux-based systems, understanding how to create a tailored environment to support image processing and wireless data transfer. This project seeks to harness the potential of Raspberry Pi devices for transferring image data seamlessly, opening avenues for applications such as underwater research, environmental monitoring, and remote image analysis. It serves as a practical learning experience, allowing me to deepen my knowledge in the domains of embedded linux and wireless communication.
+
 ## Block Diagram
 
 ![Wireless image transfer (1)](https://github.com/Rishikesh38/Aesd_Final_Project/assets/86314597/0157d964-3a13-4a8b-b2e9-fe723a2e613c)
