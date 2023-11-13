@@ -1,33 +1,33 @@
-[Overview]
+# Overview
 
 
-[Goals]
+# Goals
 
 
-[Block Diagram]
+# Block Diagram
 
 
-[Target Build System]
+# Target Build System
 
 
-[Hardware Platform]
+# Hardware Platform
 
 
-[Open Source Projects Used]
+# Open Source Projects Used
 
-[Previously Discussed Content]
+# Previously Discussed Content
 
-[Buildroot-base]
+# Buildroot-base
 
-[New Content]
+# New Content
 
-[Shared Material]
-
-
-[Source Code Organization]
+# Shared Material
 
 
-[Team project members:]
+# Source Code Organization
 
-[Schedule Page]
-Project Schedule is 
+
+# project member
+
+# Schedule Page
+
