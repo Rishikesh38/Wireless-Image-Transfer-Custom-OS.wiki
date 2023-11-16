@@ -48,6 +48,8 @@ The project employs two Raspberry Pi 4 boards, both of which have been procured 
 
 [V4L2](https://www.kernel.org/doc/html/v4.9/media/kapi/v4l2-intro.html)
 
+[Buildroot](https://buildroot.org/)
+
 Will update as per usage. 
 
 # Previously Discussed Content
