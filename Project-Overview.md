@@ -71,7 +71,7 @@ Leveraging insights, materials and my own code base from the Real-Time Embedded 
 
 Entire Code base will be available at [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
 
-As of now I am planning to use the above repo only for both source and one for build system. But I might switch the plan and use two separate repo's
+As of now I am planning to use the above repo only for both source and build system. But, I might switch the plan and use two separate repo's like below
 
 Source : [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
 
