@@ -70,14 +70,11 @@ Will update as per usage.
 Leveraging insights, materials and my own code base from the Real-Time Embedded Systems (RTES) course to enhance capabilities in image processing and camera interfacing : [REFERENCE/CREDITS](https://sites.google.com/colorado.edu/ecen5623-summer)
 
 # Source Code Organization
+Two separate repo's like below
 
-Entire Code base will be available at [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
+Buildroot : [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
 
-As of now I am planning to use the above repo only for both source and build system. But, I might switch the plan and use two separate repo's like below
-
-Source : [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38)
-
-Buildroot : [HERE](https://github.com/Rishikesh38/Aesd_Final_Project)
+Source : [HERE](https://github.com/Rishikesh38/Aesd_Final_Project)
 
 # Schedule Page
 Project Schedule is [HERE](https://github.com/users/Rishikesh38/projects/2)
