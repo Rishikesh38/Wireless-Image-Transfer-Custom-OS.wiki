@@ -28,7 +28,7 @@ By working on this project, I will gain practical insights into the intricacies 
 
 ## Block Diagram
 
-![Wireless image transfer (1)](https://github.com/Rishikesh38/Aesd_Final_Project/assets/86314597/0157d964-3a13-4a8b-b2e9-fe723a2e613c)
+![Wireless image transfer buildroot](https://github.com/Rishikesh38/Aesd_Final_Project/assets/86314597/ed848cc2-4ad8-418f-8070-54ef79fbbaf0)
 
 
 
