@@ -2,7 +2,7 @@
 
 The "Wireless Image Transfer System" project involves the utilization of two Raspberry Pi devices, one acting as a server connected to a camera and the other as a client. The server captures RGB frames using device drivers implemented for the camera, following Video for Linux 2 (V4L2) standards. After capturing and converting the frames to RGB format, they are transmitted to the client through TCP/IP communication using socket programming.
 
-The client, equipped with an SD card, receives and stores the transmitted frames. It has the capability to send commands to the server, allowing for control over the frame transfer process. For instance, the client can initiate or halt the image transfer based on specific requirements. This system is particularly valuable for scenarios such as underwater image capture, where the server captures images beneath the water surface and wirelessly transmits them to the shore. Applications include underwater research, environmental monitoring, or any situation where remote image transfer and analysis are essential.
+The client, equipped with an SD card, receives and stores the transmitted frames. It has the capability to send commands to the server, allowing for control over the frame transfer process. For instance, the client can request number of frames needed based on specific requirements. This system is particularly valuable for scenarios such as underwater image capture, where the server captures images beneath the water surface and wirelessly transmits them to the shore. Applications include underwater research, environmental monitoring, or any situation where remote image transfer and analysis are essential.
 
 ## Goals
 
@@ -16,7 +16,7 @@ The client, equipped with an SD card, receives and stores the transmitted frames
 
 5. SD Card Image Storage: Enable the client Raspberry Pi to efficiently store received RGB frames onto an SD card, ensuring proper organization and retrieval of transferred images.
 
-6. Command-Control Functionality: Implement command-control functionality, allowing the client to send specific commands to the server, such as starting or stopping the image transfer process.
+6. Command-Control Functionality: Implement command-control functionality, allowing the client to send specific commands to the server, such as number of images needed.
 
 7. Documentation and User Guide: Create comprehensive documentation and a user guide for the wireless image transfer system, providing clear instructions for setup, configuration, and troubleshooting.
 
