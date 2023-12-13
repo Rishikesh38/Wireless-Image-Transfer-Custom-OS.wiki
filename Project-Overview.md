@@ -78,3 +78,6 @@ Source : [HERE](https://github.com/Rishikesh38/Aesd_Final_Project)
 
 # Schedule Page
 Project Schedule is [HERE](https://github.com/users/Rishikesh38/projects/2)
+
+# Student Video Demo 
+Rishikesh Sundaragiri [HERE](https://github.com/cu-ecen-aeld/final-project-Rishikesh38/wiki/Rishikesh-Sundaragiri's-Final-Project-video)
